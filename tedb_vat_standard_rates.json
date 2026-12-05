@@ -1,0 +1,558 @@
+{
+ "query": {
+  "searchForm": {
+   "selectedMemberStates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30
+   ],
+   "dateFrom": null,
+   "dateTo": "2026/12/05",
+   "selectedCategories": [],
+   "selectedCnCodes": [],
+   "selectedCpaCodes": []
+  },
+  "availableFacets": null,
+  "selectedFacets": null
+ },
+ "tedb_last_update": "19/12/2025 09:18",
+ "result": [
+  {
+   "countryName": "Austria",
+   "isoCode": "AT",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 20.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Belgium",
+   "isoCode": "BE",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "<p>Article 1, paragraph 1, of the Royal Decree n° 20 of 20 July 1970</p>"
+    }
+   ]
+  },
+  {
+   "countryName": "Cyprus",
+   "isoCode": "CY",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 19.0,
+     "situationOn": "2026/01/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Czechia",
+   "isoCode": "CZ",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "<p>Art. 47 of the VAT Act.</p>"
+    }
+   ]
+  },
+  {
+   "countryName": "Germany",
+   "isoCode": "DE",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 19.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "VAT - Import - "
+    },
+    {
+     "key": null,
+     "value": 19.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Denmark",
+   "isoCode": "DK",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 25.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Greece",
+   "isoCode": "EL",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 24.0,
+     "situationOn": "2026/01/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "France",
+   "isoCode": "FR",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 20.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "<p><a href=\"http://bofip.impots.gouv.fr/bofip/1379-PGP\" target=\"_blank\" rel=\"noopener noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer noopener noreferrer\">http://bofip.impots.gouv.fr/bofip/1379-PGP</a></p>\r\n<p>Article 278 of the General Tax Code</p>"
+    }
+   ]
+  },
+  {
+   "countryName": "Hungary",
+   "isoCode": "HU",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 27.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Ireland",
+   "isoCode": "IE",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 23.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "<p>The Standard Rate of VAT was temporarily reduced from 23% to 21% from 1 September 2020 to 28 February 2021. It has been restored to 23% from 1 March 2021.</p>"
+    }
+   ]
+  },
+  {
+   "countryName": "Luxembourg",
+   "isoCode": "LU",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 17.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "<p>Art. 39(3) of VAT law</p>"
+    }
+   ]
+  },
+  {
+   "countryName": "Latvia",
+   "isoCode": "LV",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "<p>Section 41, Paragraph 1, Clause 1 of the <a href=\"https://likumi.lv/ta/en/en/id/253451-value-added-tax-law\" rel=\"noopener noreferrer\" target=\"_blank\">Law</a>.</p>"
+    }
+   ]
+  },
+  {
+   "countryName": "Malta",
+   "isoCode": "MT",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 18.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Netherlands",
+   "isoCode": "NL",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Romania",
+   "isoCode": "RO",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "United Kingdom (former Member State)",
+   "isoCode": "UK",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 20.0,
+     "situationOn": "2020/01/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "United Kingdom (Northern Ireland)",
+   "isoCode": "XI",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 20.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Spain",
+   "isoCode": "ES",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 7.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": "VAT - Canary Islands - "
+    },
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Italy",
+   "isoCode": "IT",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 22.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Croatia",
+   "isoCode": "HR",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 25.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Lithuania",
+   "isoCode": "LT",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 21.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Poland",
+   "isoCode": "PL",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 23.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Slovak Republic",
+   "isoCode": "SK",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 23.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Slovenia",
+   "isoCode": "SI",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 22.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Sweden",
+   "isoCode": "SE",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 25.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Portugal",
+   "isoCode": "PT",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 23.0,
+     "situationOn": "2026/01/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Bulgaria",
+   "isoCode": "BG",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 20.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Estonia",
+   "isoCode": "EE",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 24.0,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  },
+  {
+   "countryName": "Finland",
+   "isoCode": "FI",
+   "historized": null,
+   "type": "STANDARD",
+   "rates": [
+    {
+     "key": null,
+     "value": 25.5,
+     "situationOn": "2026/07/01",
+     "cnCodes": null,
+     "cpaCodes": null,
+     "category": null,
+     "comments": null
+    }
+   ]
+  }
+ ]
+}

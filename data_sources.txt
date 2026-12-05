@@ -1,0 +1,41 @@
+DATA SOURCES: "Which EU market should a UK brand enter next?"
+================================================================
+
+1. Demand: people buying online from non-EU sellers
+   Eurostat, "Internet purchases - origin of sellers (2020-2023)", dataset code isoc_ec_ibos
+   Indicator used: I_BPG_WRLD = online purchases in the last 3 months from sellers
+   in the rest of the world (non-EU). Since 2021 a UK seller counts as non-EU.
+   Unit: % of individuals aged 16-74 (PC_IND, ind_type IND_TOTAL). Year: 2023,
+   the latest year Eurostat published this breakdown.
+   Data Browser: https://ec.europa.eu/eurostat/databrowser/view/isoc_ec_ibos/default/table?lang=en
+   API call:     https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibos?format=JSON&lang=EN&ind_type=IND_TOTAL&unit=PC_IND&time=2023
+   Raw file:     raw/eurostat_isoc_ec_ibos_2023.json
+
+2. Market size: population aged 16-74
+   Eurostat, "Population on 1 January by age and sex", dataset code demo_pjan
+   Single years of age 16 to 74 summed, both sexes, 1 January 2023
+   (matches the age band and year of the shopper survey).
+   Data Browser: https://ec.europa.eu/eurostat/databrowser/view/demo_pjan/default/table?lang=en
+   API base:     https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?format=JSON&lang=EN&sex=T&unit=NR&time=2023&age=Y16&age=Y17 ... &age=Y74
+   Raw file:     raw/eurostat_demo_pjan_2023_age16-74.json
+
+3. Cost: standard VAT rate per member state
+   European Commission, DG TAXUD, Taxes in Europe Database (TEDB)
+   Standard rate in force on 5 December 2026. Mainland rate used; territorial
+   variants excluded (e.g. Spain's Canary Islands 7%).
+   TEDB (VAT search): https://ec.europa.eu/taxation_customs/tedb/
+   DG TAXUD VAT rates page: https://taxation-customs.ec.europa.eu/taxation/vat/vat-directive/vat-rates_en
+   API used:     POST https://ec.europa.eu/taxation_customs/tedb/rest-api/vatSearch
+                 (country IDs from https://ec.europa.eu/taxation_customs/tedb/rest-api/configurations)
+   Raw file:     raw/tedb_vat_standard_rates.json
+
+Derived metric
+   People buying from non-EU sellers (m) = I_BPG_WRLD % x population aged 16-74.
+   EU27 check: 11.64% x 332.0m = 38.6m, equal to the sum across the 27 countries.
+   "Sweet spot" = non-EU buying above the EU27 average (11.6%) AND VAT at or below
+   the UK standard rate (20%).
+   Joined table: data/eu_markets.csv
+
+Reproduce
+   python fetch_data.py       (downloads raw/)
+   python build_dashboard.py  (writes data/eu_markets.csv and dashboard.html)
